@@ -1,0 +1,13 @@
+# Roblox place files (generated, don't commit these)
+*.rbxl
+*.rbxlx
+
+# Aftman binary cache
+.aftman/
+
+# VS Code local settings
+.vscode/settings.json
+
+# OS junk
+.DS_Store
+Thumbs.db
